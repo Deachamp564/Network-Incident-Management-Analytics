@@ -69,9 +69,16 @@ Documentation/
 └── Analysis_Notes/
 ```
 
-## Notes
+## Power BI Dashboard
 
-SQL scripts in this repository are reconstructed versions of the analysis queries and were run against the project database. The public project focuses on analytical logic and aggregate findings; raw incident-level records and identifying fields are not published.
+The report has been built with an executive-style overview including incident volume, SLA performance, assignment-group comparison, priority performance, reopened incident comparison, monthly trends, and reassignment/subcategory analysis.
+
+See [dashboard documentation](Documentation/POWER_BI_DASHBOARD.md) for the report outline. Metric validation and final QA remain outstanding.
+
+## SQL Notes
+
+The repository contains reconstructed analysis queries and selected preserved aggregate queries. They are intended for the local project database. Individual incident investigation queries, incident ticket identifiers, assignee/resolver names, and raw incident data are excluded from the public repository.
+
 
 ## Author
 
