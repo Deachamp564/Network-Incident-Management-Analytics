@@ -1,0 +1,18 @@
+# Dataset files and sensitive incident-level exports
+*.csv
+*.xlsx
+*.xls
+*.json
+*.parquet
+
+# Power BI backups and temporary files
+*.pbix~
+*.pbit~
+*.tmp
+*.bak
+
+# Local environment and logs
+*.log
+.env
+.DS_Store
+Thumbs.db
