@@ -5,7 +5,9 @@
 *.json
 *.parquet
 
-# Power BI backups and temporary files
+# Power BI files (may contain embedded incident-level data)
+*.pbix
+*.pbit
 *.pbix~
 *.pbit~
 *.tmp
