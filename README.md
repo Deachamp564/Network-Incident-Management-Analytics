@@ -83,7 +83,7 @@ See [dashboard documentation](Documentation/POWER_BI_DASHBOARD.md) for the repor
 
 ## SQL Notes
 
-The repository contains 45 SQL analysis scripts, including aggregate analysis queries and data-quality checks. They are intended to run against the local project database described in [the SQL Script Guide](Documentation/SQL_SCRIPT_GUIDE.md).
+The repository contains 46 SQL analysis scripts, including aggregate analysis queries and data-quality checks. They are intended to run against the local project database described in [the SQL Script Guide](Documentation/SQL_SCRIPT_GUIDE.md).
 
 Public scripts are designed to return aggregate results rather than individual incident investigation records. Raw incident data and individual ticket-level outputs are excluded.
 
