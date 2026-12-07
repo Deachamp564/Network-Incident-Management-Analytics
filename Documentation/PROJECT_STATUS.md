@@ -25,7 +25,7 @@ Network Incident Management Analytics — an independent portfolio project using
 ## Repository status
 
 - Nine SQL analysis folders are present.
-- 45 SQL scripts are currently published.
+- 46 SQL scripts are currently published.
 - Four supporting Markdown documents are present.
 - Dashboard screenshot is stored in the repository root and embedded in the README.
 - The raw source CSV and Power BI PBIX file are not published.
