@@ -1,32 +1,48 @@
 # Project Status
 
 ## Project
-Network Incident Management Analytics — portfolio project using the UCI Incident Management Process Enriched Event Log (anonymized ServiceNow incident records).
+
+Network Incident Management Analytics — an independent portfolio project using the UCI Incident Management Process Enriched Event Log (anonymized ServiceNow incident records).
 
 ## Scope
-- SQL Server analysis and data quality checks
+
+- SQL Server analysis and data-quality checks
 - SLA performance analysis
 - Resolution-time analysis
 - Reassignment and reopened incident analysis
-- Assignment group and subcategory comparisons
+- Assignment-group and subcategory comparisons
 - Temporal trends
 - Power BI dashboard
 
 ## Dataset
+
 - Source: UCI Machine Learning Repository
 - Dataset: Incident Management Process Enriched Event Log
 - DOI: 10.24432/C57S4H
 - License: CC BY 4.0
 - Raw data is intentionally not stored in this public repository.
 
-## Power BI
-The dashboard has been built. Dashboard validation is intentionally a separate task and has not yet been completed.
+## Repository status
+
+- Nine SQL analysis folders are present.
+- 45 SQL scripts are currently published.
+- Four supporting Markdown documents are present.
+- Dashboard screenshot is stored in the repository root and embedded in the README.
+- The raw source CSV and Power BI PBIX file are not published.
 
 ## Publication safeguards
-Do not publish the raw CSV or SQL result sets that expose ticket identifiers, assignee/resolver names, or other individual-level fields. Aggregate analysis scripts are preferred.
 
-## Next portfolio tasks
-1. Organize and publish safe SQL scripts.
-2. Add dashboard screenshots and a PBIX file if appropriate and safe to share.
-3. Complete the Notion case study.
-4. Prepare the portfolio and LinkedIn project showcase.
+- Public data-quality scripts return aggregate checks rather than incident-level rows.
+- Do not publish raw CSV files, individual incident identifiers, assignee/resolver names, or detailed row-level incident outputs.
+- Use aggregate query outputs for portfolio screenshots and written findings.
+
+## Validation status
+
+The dashboard visuals have been built. SQL-to-Power BI metric validation and final dashboard QA have intentionally not been completed yet and remain separate from this repository-structure and publication-safety review.
+
+## Remaining release tasks
+
+1. Complete a consistency and dependency review of the SQL scripts.
+2. Confirm that the scripts' assumptions match the documented local database schema.
+3. Review the dashboard metrics separately before making new metric claims.
+4. Add the final Notion case study link when the case study is ready.
